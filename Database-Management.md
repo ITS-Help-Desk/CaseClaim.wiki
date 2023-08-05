@@ -1,4 +1,3 @@
-# Database Management
 The data for the ITS Help Desk Case Claim Bot (claims, users, outages, etc.) is stored in a [MySQL](https://www.mysql.com/) database. 
 
 ## Downloading MySQL
