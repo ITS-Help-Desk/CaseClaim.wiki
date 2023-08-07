@@ -29,3 +29,20 @@ To login to the database, open a terminal and run ```mysql -u root -p```, then e
 ![Screenshot 2023-08-04 at 7 55 37 PM](https://github.com/ajockelle/CaseClaim/assets/76797236/5920d4c3-bc46-4bdc-9a9a-6fad595f0621)
 
 If you can see this screen, then you've installed MySQL successfully! 🥳
+
+# Setting up the Database
+Once you're logged in successfully, run the following commands:
+- `mysql> CREATE DATABASE ITSCaseClaim`
+- `mysql> USE ITSCaseClaim`
+- `mysql> SOURCE /path/to/file/createdb.sql`
+
+For the file path of `createdb.sql`, you will need the **ABSOLUTE FILE PATH**.
+To find the absolute file path, go to the folder that `createdb.sql` is located in, and click the file path at the top.
+
+![filepath](https://github.com/ajockelle/CaseClaim/assets/76797236/a41b4352-1d24-494d-8001-cfa757acf8ff)
+
+Then copy the result. You can then paste it into the MySQL console and add `\createdb.sql` in order to run.
+
+Example: `mysql> source C:\Users\aalbizati\Desktop\bot\sql\createdb.sql`
+
+After this command is run successfully, the database is ready to use.
