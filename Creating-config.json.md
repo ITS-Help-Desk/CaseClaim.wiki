@@ -15,6 +15,14 @@ In the main folder of the project, the `config.json` file is responsible for con
     0,
     0
   ],
+
+  "team_icons": [
+     "",
+     "",
+     "",
+     "",
+     ""
+  ]
   
   "db_user": "",
   "db_password": "",
