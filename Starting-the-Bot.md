@@ -19,3 +19,10 @@ After all dependencies have been downloaded successfully you can run the `main.p
 - On macOS/Linux:
    - `python3 main.py`
 
+A successful startup will look something like this:
+```MySQL Database connection successful
+2023-08-07 11:53:58 INFO     discord.client logging in using static token
+2023-08-07 11:53:59 INFO     discord.gateway Shard ID None has connected to Gateway (Session ID: d5fd152c827bfa0421a05a64045488ee).
+Logged in as Case Claim Test#6554!
+13 commands synced
+```
