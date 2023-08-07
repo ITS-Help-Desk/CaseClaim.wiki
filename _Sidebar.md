@@ -1,4 +1,5 @@
   * [Home](https://github.com/ajockelle/CaseClaim/wiki/Home)
+  * [Making Contributions()
   * Setting up the Bot
     * [Database Setup](https://github.com/ajockelle/CaseClaim/wiki/Database-Setup)
     * [Creating config.json](https://github.com/ajockelle/CaseClaim/wiki/Creating-config.json)
