@@ -7,6 +7,7 @@ In the main folder of the project, the `config.json` file is responsible for con
   "claims_channel": 0,
   "error_channel": 0,
   "announcement_channel": 0,
+  "log_channel": 0,
   
   "teams": [
     0,
