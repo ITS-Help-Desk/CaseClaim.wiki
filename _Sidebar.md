@@ -6,8 +6,5 @@
     * [Creating config.json](https://github.com/ajockelle/CaseClaim/wiki/Creating-config.json)
     * [Starting the Bot](https://github.com/ajockelle/CaseClaim/wiki/Starting-the-Bot)
     * [Common Troubleshooting](https://github.com/ajockelle/CaseClaim/wiki/Common-Troubleshooting)
-  * Common Bot Operations
-    * [Commands]()
-    * [Views]()
-    * [Forms]()
-    * [Looping Tasks]()
+  * Development
+    * [Bot Structure Overview]()
