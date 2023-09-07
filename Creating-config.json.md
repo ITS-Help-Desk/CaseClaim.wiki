@@ -9,22 +9,6 @@ In the main folder of the project, the `config.json` file is responsible for con
   "announcement_channel": 0,
   "log_channel": 0,
   
-  "teams": [
-    0,
-    0,
-    0,
-    0,
-    0
-  ],
-
-  "team_icons": [
-     "",
-     "",
-     "",
-     "",
-     ""
-  ]
-  
   "db_user": "",
   "db_password": "",
   "db_host": "",
@@ -45,12 +29,6 @@ Then, go back to the list of channels and right click on the channel's name.
 
 The ID will be copied to your clipboard, and you can paste this value into the `config.json` file where applicable (no need for quotation marks).
 
-## How to Get Role ID Numbers
-Click on a user who has the role you need the ID of, and right click on their role.
-
-![roleid](https://github.com/ajockelle/CaseClaim/assets/76797236/93650d23-177d-4bcd-a681-169604138ef5)
-
-The ID will be copied to your clipboard, and you can paste this value into `config.json` in the teams list where applicable (no need for quotation marks). The list is unordered, however each value must have a comma afterwards except for the last one.
 
 ## Database Information
 For the database section of the `config.json` file, the information needed is as follows:
@@ -58,5 +36,7 @@ For the database section of the `config.json` file, the information needed is as
 - "db_password" -> The password for the database user (created on MySQL setup)
 - "db_host" -> The name of the database host (usually "localhost")
 - "db_name" -> The name of the database
+
+
 ## Verifying
 When the bot is started up, a ValueError will be raised if the `config.json` file doesn't contain all the necessary information.
