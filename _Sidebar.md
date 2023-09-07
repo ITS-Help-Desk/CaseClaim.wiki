@@ -7,4 +7,4 @@
     * [Starting the Bot](https://github.com/ajockelle/CaseClaim/wiki/Starting-the-Bot)
     * [Common Troubleshooting](https://github.com/ajockelle/CaseClaim/wiki/Common-Troubleshooting)
   * Development
-    * [Bot Structure Overview]()
+    * [Bot Structure Overview](https://github.com/ajockelle/CaseClaim/wiki/Bot-Structure-Overview)
