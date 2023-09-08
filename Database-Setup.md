@@ -54,3 +54,5 @@ INSERT INTO Teams (role_id, color, image_url, points) VALUES
 Before running this command, make sure to replace the values inside of the square brackets with the actual values for the server. Additionally, the lines with `(...)` need to be filled in with the same formatting as the first line.
 
 The last line must stay as `(0, '', '', 0)` because this is the default team.
+
+After the teams have been added, the database is ready to use!
