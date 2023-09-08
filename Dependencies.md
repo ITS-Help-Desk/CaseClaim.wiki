@@ -1,0 +1,9 @@
+- discord.py [2.2.2](https://pypi.org/project/discord.py/)
+  - Used as the bridge between Discord and Python.
+  - Allows the bot to send and receive messages.
+- matplotlib [3.7.2](https://pypi.org/project/matplotlib/)
+  - Used to create barchart graphs for leadstats and casedist.
+- mysql-connector-python [8.1.0](https://pypi.org/project/mysql-connector-python/)
+  - Used to connect the MySQL database to Python.
+- aiohttp [3.8.3](https://pypi.org/project/aiohttp/)
+  - Used to download the team icons and display them on the server's avatar.
