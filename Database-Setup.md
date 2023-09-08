@@ -31,18 +31,26 @@ To login to the database, open a terminal and run ```mysql -u root -p```, then e
 If you can see this screen, then you've installed MySQL successfully! 🥳
 
 # Setting up the Database
-Once you're logged in successfully, run the following commands:
+Once you're logged in successfully, move yourself to the bot's directory and run the following commands:
 - `mysql> CREATE DATABASE ITSCaseClaim`
 - `mysql> USE ITSCaseClaim`
-- `mysql> SOURCE /path/to/file/createdb.sql`
-
-For the file path of `createdb.sql`, you will need the **ABSOLUTE FILE PATH**.
-To find the absolute file path, go to the folder that `createdb.sql` is located in, and click the file path at the top.
+- `mysql> SOURCE createdb.sql`
 
 ![filepath](https://github.com/ajockelle/CaseClaim/assets/76797236/a41b4352-1d24-494d-8001-cfa757acf8ff)
 
-Then copy the result. You can then paste it into the MySQL console and add `\createdb.sql` in order to run.
+After this command is run successfully, the last thing needed to setup the database is to add teams.
 
-Example: `mysql> source C:\Users\aalbizati\Desktop\bot\sql\createdb.sql`
+## Adding Teams
+To add the teams, use the following command:
+```sql
+INSERT INTO Teams (role_id, color, image_url, points) VALUES
+([TEAM ID], [HEX COLOR STR (e.g. '#00FF00')], [IMAGE URL STR], 0),
+(...),
+(...),
+(...),
+(0, '', '', 0);
+```
 
-After this command is run successfully, the database is ready to use.
+Before running this command, make sure to replace the values inside of the square brackets with the actual values for the server. Additionally, the lines with `(...)` need to be filled in with the same formatting as the first line.
+
+The last line must stay as `(0, '', '', 0)` because this is the default team.
