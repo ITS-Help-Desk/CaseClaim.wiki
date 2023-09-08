@@ -3,6 +3,12 @@ This page will list some common issues and some ways to troubleshoot them.
 **WORK IN PROGRESS**
 
 ## ValueError
+These types of error messages only occur on startup (preventing the bot from going online), and typically look like this:
+```
+ValueError: Please add the require config information into config.json
+```
+This error is due to the **config.json** file not having complete information. Please refer to [this page](https://github.com/ajockelle/CaseClaim/wiki/Creating-config.json) for how to format the **config.json** file.
+
 ## 404 Unknown Member
 These types of error messages look like this:
 ```
