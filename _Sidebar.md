@@ -9,3 +9,4 @@
   * Development
     * [Bot Structure Overview](https://github.com/ajockelle/CaseClaim/wiki/Bot-Structure-Overview)
     * [Discord API](https://github.com/ajockelle/CaseClaim/wiki/Discord-API)
+    * [Dependencies](https://github.com/ajockelle/CaseClaim/wiki/Dependencies)
