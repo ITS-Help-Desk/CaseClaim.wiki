@@ -1,8 +1,10 @@
 - discord.py [2.2.2](https://pypi.org/project/discord.py/)
   - Used as the bridge between Discord and Python.
   - Allows the bot to send and receive messages.
+- pandas [2.1.0](https://pypi.org/project/pandas/)
+  - Used to create barchart graphs for leadstats.
 - matplotlib [3.7.2](https://pypi.org/project/matplotlib/)
-  - Used to create barchart graphs for leadstats and casedist.
+  - Used to modify leadstats barcharts and create casedist charts.
 - mysql-connector-python [8.1.0](https://pypi.org/project/mysql-connector-python/)
   - Used to connect the MySQL database to Python.
 - aiohttp [3.8.3](https://pypi.org/project/aiohttp/)
