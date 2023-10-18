@@ -10,4 +10,5 @@ And the following channels:
 - Cases channel
 - Check channel (only for `Lead` role)
 - Announcements channel (read-only for `Tech` role)
-- Error channel (soon to be replaced with log channel)
+- Error channel (only for `Dev` role)
+- Bot channel
