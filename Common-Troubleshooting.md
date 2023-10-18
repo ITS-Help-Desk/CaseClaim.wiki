@@ -20,3 +20,7 @@ This usually occurs once every day (also on startup). These errors can safely be
 
 ## Session null messages
 ## Can't see commands
+If the commands aren't automatically populating when the bot is run, first please allow for one hour for all the commands to synchronize. If the issue is persisting, also ensure that all of the server's roles were setup successfully. Restarting the bot a few times may help.
+
+## ValueError: Unsupported image type given
+These errors are caused by the team icon image link being an invalid file type. Please ensure that the images provided are a PNG or a JPG file. To edit the image after adding the team, run the MySQL command ```UPDATE Teams SET image_url='URL GOES HERE' WHERE `role_id`={ROLE ID}```
