@@ -12,11 +12,16 @@ In the main folder of the project, the `config.json` file is responsible for con
   "db_user": "",
   "db_password": "",
   "db_host": "",
-  "db_name": ""
+  "db_name": "",
+
+  "holidays": [
+      "10-01",
+      "9-2"
+   ]
 }
 ```
 
-In this example, all zeros need to be replaced with the channel ID numbers and all the empty quotation marks must be replaced with the database information (in quotation marks).
+In this example, all zeros need to be replaced with the channel ID numbers and all the empty quotation marks must be replaced with the database information (in quotation marks). The holidays list can be expanded or shrank depending on which days aren't working days.
 
 ## How to Get Channel ID Numbers
 First, enable developer mode by going to **User Settings -> Advanced -> Developer Mode**
