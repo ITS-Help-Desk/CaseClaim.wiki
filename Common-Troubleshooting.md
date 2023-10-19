@@ -40,3 +40,28 @@ If the commands aren't automatically populating when the bot is run, first pleas
 
 ## ValueError: Unsupported image type given
 These errors are caused by the team icon image link being an invalid file type. Please ensure that the images provided are a PNG or a JPG file. To edit the image after adding the team, run the MySQL command ```UPDATE Teams SET image_url='URL GOES HERE' WHERE `role_id`={ROLE ID}```
+
+## Unknown Interaction
+Unknown interaction errors usually look like this:
+```
+[2023-10-17 11:25:20] [ERROR   ] discord.ui.view: Ignoring exception in view <LeaderboardView timeout=None children=2> for item <Button style=<ButtonStyle.secondary: 2> url=None disabled=False label='My Rank' emoji=None row=None>
+Traceback (most recent call last):
+  File "C:\Users\Helpdesk\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\ui\view.py", line 427, in _scheduled_task
+    await item.callback(interaction)
+  File "C:\Users\Helpdesk\Desktop\CaseClaim\bot\views\leaderboard_view.py", line 95, in button_myrank
+    await interaction.response.send_message(embed=embed, ephemeral=True, delete_after=180)
+  File "C:\Users\Helpdesk\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\interactions.py", line 778, in send_message
+    await adapter.create_interaction_response(
+  File "C:\Users\Helpdesk\AppData\Local\Programs\Python\Python311\Lib\site-packages\discord\webhook\async_.py", line 219, in request
+    raise NotFound(response, data)
+discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction
+```
+These errors happen whenever it takes more than 3 seconds to respond to an interaction (usually caused by slow processes like the leaderboard buttons). These errors can be safely ignored as they can usually be resolved by pushing the button again.
+
+## Command Not Found
+Errors usually look like this:
+```
+[2023-10-17 14:55:41] [ERROR   ] discord.ext.commands.bot: Ignoring exception in command None
+discord.ext.commands.errors.CommandNotFound: Command "cl12345678" is not found
+```
+These errors are caused by users typing in the wrong command name. In this example, this user typed in **/cl** instead of **/claim**. This error causes no problems with the bot's functionality and can be safely ignored.
