@@ -1,4 +1,4 @@
-As more and more updates come to the bot, the MySQL database table schemas will also change. To update
+As more and more updates come to the bot, the MySQL database table schemas will also change. To update your work environment, please look to the latest pull requests as they have instructions for how to update the MySQL table. If there are many pull requests that need to be sifted through, start with the oldest one until you've completed the latest one.
 
 
 ## Complete Refresh
