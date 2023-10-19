@@ -9,3 +9,5 @@
   - Used to connect the MySQL database to Python.
 - aiohttp [3.8.3](https://pypi.org/project/aiohttp/)
   - Used to download the team icons and display them on the server's avatar.
+- pytz [2023.3](https://pypi.org/project/pytz/)
+  - Used to convert from UTC datetimes provided by the Discord API into PST datetimes.
