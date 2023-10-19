@@ -1,6 +1,16 @@
 # Bot Structure Overview
 This Discord bot contains 4 main types of Python files that are separated into different directories.
 
+## main.py
+`main.py` runs all of the starting code for the bot, including setting up the database and reading all of the content from `config.json`. At the very end is a call to `bot.py` to start the bot.
+
+## bot.py
+`bot.py` runs all of the routine actions of the bot including updating the team icon, refreshing the database, and managing shared methods like `check_if_pa` as an example.
+
+
+## helpers.py
+`helpers.py` contains all of the shared functions that need to be used by many different functions in the bot's code. For example, it contains code that converts numbers into months (1 --> "January). It also contains the main functions for sifting through the leaderboard and leadstats data.
+
 
 ## Cogs
 A cog is a type of Python file that handles all slash commands. For example, when the **/claim** command is run, the cog handler in `claim_command.py` is run. Button actions are **NEVER** handled inside of a cog.
