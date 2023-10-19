@@ -12,5 +12,5 @@
     * [Dependencies](https://github.com/ajockelle/CaseClaim/wiki/Dependencies)
   * Managing Development Environment
     * [Updating Code](https://github.com/ajockelle/CaseClaim/wiki/Updating-Code)
-    * [Updating MySQL]
+    * [Updating MySQL](https://github.com/ajockelle/CaseClaim/wiki/Updating-MySQL)
     * [Updating config.json]
