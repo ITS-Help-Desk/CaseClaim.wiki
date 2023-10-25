@@ -13,4 +13,4 @@
   * Managing Development Environment
     * [Updating Code](https://github.com/ajockelle/CaseClaim/wiki/Updating-Code)
     * [Updating MySQL](https://github.com/ajockelle/CaseClaim/wiki/Updating-MySQL)
-    * [Updating config.json]
+    * [Updating config.json](https://github.com/ajockelle/CaseClaim/wiki/Updating-config.json)
